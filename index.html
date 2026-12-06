@@ -164,6 +164,21 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
 }
+
+.talk-links {
+  margin-left: 8px;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.talk-links a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.talk-links a:hover {
+  text-decoration: underline;
+}    
     
     .person-card {
       min-width: 0; padding: 22px 15px 19px; text-align: center;
@@ -508,7 +523,19 @@
             <tr>
               <td class="schedule-time"><time>9:00–10:00 AM</time></td>
               <td class="schedule-speaker"><strong>Dinesh Krishnamoorthy</strong><span>IIT Palakkad</span></td>
-              <td class="schedule-talk">Tutorial talk : Adversary Method</td>
+              <!-- <td class="schedule-talk">Tutorial talk : Adversary Method</td> -->
+              <td class="schedule-talk">
+                Tutorial talk: Adversary Method
+                <span class="talk-links">
+                  [
+                  <a href="https://eccc.weizmann.ac.il/report/2026/280/"
+                     target="_blank" rel="noopener noreferrer">arXiv</a>
+                  |
+                  <a href="slides/adversary-method.pdf"
+                     target="_blank" rel="noopener noreferrer">Slides</a>
+                  ]
+                </span>
+              </td>
             </tr>
             <tr>
               <td class="schedule-time"><time>10:00–11:00 AM</time></td>
