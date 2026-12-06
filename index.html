@@ -178,7 +178,14 @@
 
 .talk-links a:hover {
   text-decoration: underline;
-}    
+}
+    
+  .schedule-table caption {
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: #222;
+  padding-bottom: 12px;
+}
     
     .person-card {
       min-width: 0; padding: 22px 15px 19px; text-align: center;
@@ -511,7 +518,7 @@
 
       <div class="schedule-scroll" role="region" aria-label="Workshop schedule table" tabindex="0">
         <table class="schedule-table">
-          <caption>All talks include the time for QnA.</caption>
+          <caption>All talks will be held in SIT 001 (SIT Building), IIT Delhi.</caption>
           <thead>
             <tr>
               <th scope="col">Time</th>
@@ -636,11 +643,28 @@
         <span class="location-mark" aria-hidden="true">
           <svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M19.5 10c0 5.1-7.5 11-7.5 11S4.5 15.1 4.5 10a7.5 7.5 0 1 1 15 0Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.7"/></svg>
         </span>
-        <div>
+        <!-- <div>
           <h3>Indian Institute of Technology Delhi</h3>
           <p>New Delhi, India</p>
           <p class="location-note">The specific building and room have not been provided yet. Venue details can be added here once confirmed.</p>
-        </div>
+        </div> -->
+        <div class="venue">
+          <h3>Indian Institute of Technology Delhi</h3>
+          <p>New Delhi, India</p>
+        
+          <p class="location-note">
+            <strong>Building:</strong> SIT Building <br>
+            <strong>Room:</strong> SIT 001
+          </p>
+        
+          <p class="location-link">
+            <a href="https://tinyurl.com/5cbhx8bd"
+               target="_blank"
+               rel="noopener noreferrer">
+              View venue on Google Maps
+            </a>
+          </p>
+        </div>   
       </div>
     </section>
 
